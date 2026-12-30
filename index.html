@@ -1,224 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Benjamin Holmes | Mechanical Engineering Student</title>
-<meta name="description" content="Projects and hands-on experience of Benjamin Holmes, Mechanical Engineering student at Marshall University.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benjamin Holmes | Mechanical engineering student</title>
+<meta name="description" content="Benjamin Holmes studies mechanical engineering at Marshall University and is looking for a summer 2027 internship.">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root { --ink:#1b2420; --soft:#55625b; --line:#b9c4bd; --paper:#f6f8f5; --sheet:#ffffff; --green:#00703c; }
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif; }
-a { color:var(--green); text-underline-offset:3px; }
-a:focus-visible { outline:3px solid var(--green); outline-offset:3px; }
-main, header { width:min(1040px,100% - 40px); margin-inline:auto; }
-header { padding:56px 0 0; }
-h1 { font-size:clamp(2.2rem,5.5vw,3.4rem); line-height:1.08; letter-spacing:-.02em; margin:0 0 16px; }
-.lead { font-size:1.2rem; max-width:44em; margin:0 0 32px; }
-.block { display:grid; grid-template-columns:1.5fr 1fr 1fr 1.1fr; border:1.5px solid var(--ink); background:var(--sheet); margin:0; }
-.block div { padding:12px 16px; border-left:1px solid var(--ink); }
-.block div:first-child { border-left:0; }
-dt { color:var(--soft); font-size:.82rem; }
-dd { margin:0; font-weight:600; }
-nav { display:flex; flex-wrap:wrap; gap:8px 24px; padding:20px 0 0; }
-section { padding-top:72px; }
-h2 { font-size:1.7rem; line-height:1.2; margin:0 0 8px; letter-spacing:-.01em; }
-h3 { font-size:1rem; margin:22px 0 4px; }
-p { margin:0 0 12px; max-width:62ch; }
-ul { margin:0 0 12px; padding-left:20px; max-width:62ch; }
-li { margin-bottom:6px; }
-.meta { color:var(--soft); margin-bottom:20px; max-width:none; }
-.two > div > .result:first-child { margin-top:4px; }
-.status { font-weight:600; color:var(--ink); }
-.two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:40px; align-items:start; }
-.two > div > h3:first-child { margin-top:0; }
-figure { margin:0; }
-figure img, figure svg { display:block; width:100%; height:auto; border:1px solid var(--line); background:var(--sheet); }
-figcaption { font-size:.88rem; color:var(--soft); padding-top:8px; }
-.pair { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:8px 0 28px; }
-.result { border-left:4px solid var(--green); padding:2px 0 2px 16px; margin:18px 0; font-size:1.12rem; font-weight:600; max-width:52ch; }
-footer { width:min(1040px,100% - 40px); margin:80px auto 0; padding:24px 0 48px; border-top:1.5px solid var(--ink); }
-@media (max-width:760px) {
-  header { padding-top:36px; }
-  .block { grid-template-columns:1fr 1fr; }
-  .block div:nth-child(3) { border-left:0; }
-  .block div:nth-child(n+3) { border-top:1px solid var(--ink); }
-  .two, .pair { grid-template-columns:1fr; gap:24px; }
-  section { padding-top:56px; }
-}
-@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@font-face{font-family:Inter;src:url(fonts/Inter.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-48,U+4A-24FF}
+@font-face{font-family:CapI;src:local("Segoe UI"),local("SFProText-Regular"),local("Helvetica Neue"),local("Roboto"),local("Arial");font-weight:400;size-adjust:103%;unicode-range:U+49}
+@font-face{font-family:CapI;src:local("Segoe UI Semibold"),local("SFProDisplay-Semibold"),local("HelveticaNeue-Medium"),local("Roboto Medium"),local("Arial Bold");font-weight:500 700;size-adjust:103%;unicode-range:U+49}
+:root{--ink:#f4f4f2;--soft:#a3a3a0;--line:rgba(244,244,242,.14);--amber:#f39a1f;--pad:clamp(20px,5vw,80px)}
+*{box-sizing:border-box}html{background:#000;scroll-behavior:smooth}
+body{margin:0;background:#000;color:var(--ink);font:400 18px/1.55 Inter,CapI,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--amber)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:2px}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2{font-weight:600;letter-spacing:-.04em;line-height:1;text-wrap:balance}
+h1{font-size:clamp(52px,8.6vw,136px)}h2{font-size:clamp(40px,6.4vw,100px)}
+header{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad) 44px;font-size:15px;background:linear-gradient(rgba(0,0,0,.94),rgba(0,0,0,.78) 48%,transparent);pointer-events:none}
+header a{text-decoration:none;pointer-events:auto}header>a{font-weight:500}nav{display:flex;gap:28px;color:#d2d2ce}nav a:hover{color:var(--ink)}nav a:last-child{color:var(--amber)}
+.seq{position:relative}.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.pin canvas{position:absolute;inset:0;width:100%;height:100%}
+.beat{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(40px,9vh,96px);opacity:0;visibility:hidden;will-change:opacity,transform}
+.beat.top{bottom:auto;top:clamp(96px,15vh,160px)}
+.beat p{font-size:clamp(18px,1.7vw,24px);line-height:1.45;color:#cfcfcb;max-width:34em;margin-top:20px;text-wrap:pretty}
+.shade::after{content:"";position:absolute;inset:auto 0 0;height:62%;background:linear-gradient(transparent,rgba(0,0,0,.82));pointer-events:none}.shade .beat{z-index:1}
+.big{font-size:clamp(96px,19vw,300px);font-weight:600;letter-spacing:-.06em;line-height:.86;font-variant-numeric:tabular-nums}
+.unit{font-size:clamp(20px,2vw,30px);font-weight:500;margin-bottom:12px}#model .beat p{max-width:17em}#bridge .big{font-size:clamp(88px,15vw,236px)}.note{position:absolute;right:var(--pad);bottom:20px;font-size:13px;color:#8b8b88;z-index:2}
+.tag{position:absolute;font-size:14px;line-height:1.3;color:var(--ink);opacity:0;transform:translate(-50%,8px);white-space:nowrap;text-align:center}.tag::before{content:"";display:block;width:1px;height:36px;background:rgba(244,244,242,.5);margin:0 auto 8px}.tag.up{transform:translate(-50%,calc(-100% - 8px))}.tag.up::before{display:none}.tag.up::after{content:"";display:block;width:1px;height:36px;background:rgba(244,244,242,.5);margin:8px auto 0}
+.info{padding:clamp(72px,12vh,144px) var(--pad);display:grid;grid-template-columns:1.1fr 1fr;gap:48px clamp(32px,8vw,144px);max-width:1680px;margin:auto}
+.info h3{font-size:clamp(26px,2.9vw,44px);font-weight:500;line-height:1.16;letter-spacing:-.025em;max-width:16em;text-wrap:balance}
+.info dl{display:grid;gap:0}.info dl>div{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:112px 1fr;gap:16px}dt{color:var(--soft);font-size:16px;line-height:28px}
+.info ul{padding:0;list-style:none;display:grid;gap:8px}
+.wide{position:relative;height:100vh;overflow:hidden}.wide img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.wide::after{content:"";position:absolute;inset:0;background:linear-gradient(#000,transparent 26%,transparent 46%,rgba(0,0,0,.88))}
+.wide div{position:absolute;z-index:1;left:var(--pad);right:var(--pad);bottom:clamp(40px,9vh,96px)}.wide p{font-size:clamp(18px,1.7vw,24px);line-height:1.45;color:#d6d6d2;max-width:34em;margin-top:20px}
+#curve{position:absolute;inset:0;width:100%;height:100%}
+#app{perspective:1600px;padding:16vh var(--pad) 0;text-align:left}
+#app h2{margin-bottom:20px}#app>p{color:#cfcfcb;font-size:clamp(18px,1.7vw,24px);line-height:1.45;max-width:34em;margin-bottom:56px}
+#screen{border-radius:clamp(10px,1.4vw,20px);overflow:hidden;border:1px solid rgba(244,244,242,.16);transform-origin:50% 0;will-change:transform;max-width:1400px;margin:auto}#screen img{display:block;width:100%;height:auto}
+.go{display:inline-block;margin-top:24px;font-weight:500;font-size:18px}
+footer{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:120px var(--pad) 48px;border-top:1px solid var(--line)}
+footer h2{max-width:11em}.mail{display:inline-block;margin:48px 0 0;font-size:clamp(20px,3.6vw,52px);font-weight:500;letter-spacing:-.03em;color:var(--amber);overflow-wrap:anywhere}.mail:hover{color:var(--ink)}
+.links{display:flex;gap:32px;margin-top:24px;font-size:20px}
+.facts{display:grid;grid-template-columns:repeat(3,max-content);gap:28px clamp(40px,7vw,112px);margin-top:80px}.facts dt{line-height:1.5;font-size:15px}.facts dd{font-weight:500}
+.fine{margin-top:72px;color:#8b8b88;font-size:14px;max-width:64ch}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:900px){nav a:not(:last-child){display:none}.info{grid-template-columns:1fr}.info dl>div{grid-template-columns:88px 1fr}.tag{display:none}.note{left:var(--pad);right:auto;bottom:12px;font-size:12px}.facts{grid-template-columns:1fr;gap:16px}.facts>div{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:baseline}
+.wide{height:82vh}body{font-size:17px}}
 </style>
+<link rel="icon" href="data:,">
+<noscript><style>.seq{height:auto!important}.pin{position:relative;height:auto;padding:120px 0}.beat{position:static;opacity:1;visibility:visible;padding:24px var(--pad)}.tag{display:none}</style></noscript>
 </head>
 <body>
-<header>
-  <h1>Benjamin Holmes</h1>
-  <p class="lead">I study mechanical engineering at Marshall University. I have repaired hydraulic and pneumatic equipment at a car wash, and I am looking for an engineering internship for summer 2027.</p>
-  <dl class="block">
-    <div><dt>Degree</dt><dd>B.S. Mechanical Engineering</dd></div>
-    <div><dt>Expected</dt><dd>December 2029</dd></div>
-    <div><dt>GPA</dt><dd>3.45</dd></div>
-    <div><dt>Member</dt><dd>ASME, student</dd></div>
-  </dl>
-  <nav aria-label="On this page">
-    <a href="#equipment">Equipment repair</a>
-    <a href="#bridge">Truss bridge</a>
-    <a href="#cost">Cost model</a>
-    <a href="#keychains">Keychains</a>
-    <a href="#tempo">Tempo</a>
-    <a href="#carwash">Car wash simulation</a>
-  </nav>
-</header>
-<main>
+<header><a href="#top">Benjamin Holmes</a><nav aria-label="Projects"><a href="#repair">Repair</a><a href="#bridge">Bridge</a><a href="#making">Making</a><a href="#model">Cost model</a><a href="#tempo">Tempo</a><a href="#sim">Simulation</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
 
-<section id="equipment">
-  <h2>Keeping a car wash running</h2>
-  <p class="meta">Thoroughbred Express Auto Wash, Cross Lanes, WV. October 2025 to May 2026. Returning part-time in January 2027.</p>
-  <div class="two">
-    <div>
-      <h3>The work</h3>
-      <p>A tunnel wash is one connected line. When a part of the conveyor or a roller fails, every car stops. My job was customer service, and I also did repairs each week on the hydraulic and pneumatic equipment.</p>
-      <h3>What I dealt with</h3>
-      <ul>
-        <li>Air leaks and hydraulic leaks</li>
-        <li>Equipment that had frozen</li>
-        <li>A snapped conveyor chain</li>
-        <li>A failed roller, which I helped replace</li>
-      </ul>
-    </div>
-    <div>
-      <p class="result">Replacing the roller prevented a full-day shutdown.</p>
-      <p>At peak times I guided 65 to 70 cars per hour through the tunnel. I also trained several coworkers on closing the site.</p>
-    </div>
-  </div>
-</section>
+<section class="seq" data-seq="roller" style="height:480vh" aria-label="Introduction and equipment repair"><div class="pin shade"><canvas aria-hidden="true"></canvas>
+  <div class="beat" data-at="-1 .13"><h1>Benjamin<br>Holmes</h1><p>Mechanical engineering student at Marshall University, looking for a summer 2027 internship</p></div>
+  <div class="beat" data-at=".20 .40"><h2>One roller fails.<br>Every car stops.</h2><p>Rollers like this push each car through a tunnel wash. The whole line depends on them.</p></div>
+  <div class="tag up" data-x=".236" data-y=".283">Wheel</div><div class="tag up" data-x=".432" data-y=".408">Carriage</div><div class="tag" data-x=".747" data-y=".622">Bearing</div><div class="tag up" data-x=".920" data-y=".536">Retaining ring</div>
+  <div class="beat" data-at=".74 2"><h2>I helped replace one.</h2><p>It prevented a full-day shutdown.</p></div>
+  <div class="note">3D illustration</div>
+</div></section>
+<section class="info" id="repair"><h3>I repaired the hydraulic and pneumatic equipment at a car wash every week.</h3><dl>
+  <div><dt>Fixed</dt><dd><ul><li>Air and hydraulic leaks</li><li>Frozen equipment</li><li>A snapped conveyor chain</li></ul></dd></div>
+  <div><dt>Pace</dt><dd>65 to 70 cars per hour at peak</dd></div>
+  <div><dt>Where</dt><dd>Thoroughbred Express Auto Wash, October 2025 to May 2026. My title was Customer Service Associate. I return part-time in January 2027.</dd></div>
+  <div><dt>Skills</dt><dd>Hydraulic systems, pneumatics, troubleshooting, maintenance and repair</dd></div></dl></section>
 
-<section id="bridge">
-  <h2>A spaghetti bridge that held 35 times its weight</h2>
-  <p class="meta">Marshall University, fall 2026. Team of four, which I led.</p>
-  <div class="two">
-    <div>
-      <h3>Goal</h3>
-      <p>Build a bridge from spaghetti and hot glue, load it, and report how it performed.</p>
-      <h3>My part</h3>
-      <ul>
-        <li>Sketched the Pratt truss design</li>
-        <li>Led the four-person build</li>
-        <li>Recorded the load-test data</li>
-        <li>Wrote the project report</li>
-      </ul>
-      <p class="result">The bridge held 35.1 times its own weight.</p>
-    </div>
-    <figure>
-      <svg viewBox="0 0 480 200" role="img" aria-label="Line diagram of a Pratt truss">
-        <g fill="none" stroke="#1b2420" stroke-width="3" stroke-linejoin="round">
-          <path d="M40 140H440M107 60H373M40 140L107 60M440 140L373 60"/>
-          <path d="M107 60V140M173 60V140M240 60V140M307 60V140M373 60V140"/>
-        </g>
-        <path d="M107 60L173 140M173 60L240 140M307 60L240 140M373 60L307 140" fill="none" stroke="#00703c" stroke-width="3"/>
-        <g fill="#1b2420"><path d="M40 143l-11 18h22zM440 143l-11 18h22z"/></g>
-      </svg>
-      <figcaption>The general layout of a Pratt truss, drawn for this page. It is not a drawing of our bridge. The green diagonals work in tension under a downward load.</figcaption>
-    </figure>
-  </div>
-</section>
+<section class="seq" data-seq="truss" style="height:340vh" id="bridge" aria-label="Spaghetti bridge"><div class="pin shade"><canvas aria-hidden="true"></canvas>
+  <div class="beat" data-at="-1 .24"><h2>Spaghetti.<br>Hot glue.</h2></div>
+  <div class="beat" data-at=".42 2"><div class="big"><span id="load">0.0</span>×</div><p>Our bridge held 35.1 times its own weight.</p></div>
+  <div class="note">3D illustration of a Pratt truss, the type we built</div>
+</div></section>
+<section class="info"><h3>I led a team of four, from the first sketch to the test report.</h3><dl>
+  <div><dt>My part</dt><dd><ul><li>Sketched the Pratt truss design</li><li>Led the build</li><li>Recorded the load-test data</li><li>Wrote the report</li></ul></dd></div>
+  <div><dt>Where</dt><dd>Marshall University, fall 2026</dd></div>
+  <div><dt>Skills</dt><dd>Statics, leadership, teamwork, data analysis, technical writing</dd></div></dl></section>
 
-<section id="cost">
-  <h2>A lifetime cost model in Excel</h2>
-  <p class="meta">Engineering Cost Analysis and Economy, fall 2026. Individual project, graded 20/20.</p>
-  <div class="two">
-    <div>
-      <h3>Question</h3>
-      <p>How should a person earn, save and spend so that their savings reach zero at age 85 and not before?</p>
-      <h3>What I built</h3>
-      <ul>
-        <li>An input sheet and one sheet for each of five cases</li>
-        <li>Yearly income, taxes, expenses and investment growth</li>
-        <li>Goal Seek runs for the break-even retirement age and the largest yearly donation</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Result</h3>
-      <p>The assumptions sit on one input sheet, separate from the five cases. I explained the method and the assumptions in a report with 19 sources.</p>
-    </div>
-  </div>
-</section>
+<section class="seq" data-seq="print" style="height:340vh" id="making" aria-label="3D-printed keychain"><div class="pin shade"><canvas aria-hidden="true"></canvas>
+  <div class="beat" data-at="-1 .22"><h2>Modeled in Fusion 360.</h2></div>
+  <div class="beat" data-at=".30 .60"><h2>Built one layer<br>at a time.</h2></div>
+  <div class="beat" data-at=".80 2"><h2>Then you can hold it.</h2><p>In December 2026 I designed a keychain for work and 3D printed it.</p></div>
+  <div class="note">3D illustration, not the original part</div>
+</div></section>
+<section class="wide"><img src="images/keychains-wood.jpg" alt="Nine wooden keychains with an engraved running horse and the words Thoroughbred Express" loading="lazy" data-drift><div><h2>And about 25 in wood.</h2><p>I designed these in LightBurn, set up the industrial laser engraver and made them for the maintenance crew. The district manager praised the result.</p></div></section>
+<section class="info"><h3>Two processes, both from my own design to the finished part.</h3><dl>
+  <div><dt>Printed</dt><dd>Fusion 360, CAD, 3D modeling, 3D printing</dd></div>
+  <div><dt>Engraved</dt><dd>LightBurn, laser engraving, manufacturing, problem solving</dd></div>
+  <div><dt>Settings</dt><dd>One fill layer at 50 mm/s and 9% power, two line layers at 10 mm/s and 75% power</dd></div></dl></section>
 
-<section id="keychains">
-  <h2>Two keychains, two ways to make them</h2>
-  <p class="meta">Laser engraving in February 2026, 3D printing in December 2026.</p>
-  <h3>Laser engraving</h3>
-  <p>I designed about 25 wooden keychains in LightBurn and made them on an industrial laser engraver for the maintenance crew. I set up the engraver functions as well as the artwork. The district manager praised the result.</p>
-  <div class="pair" style="margin-top:20px">
-    <figure><img src="images/keychains-wood.jpg" width="1200" height="900" loading="lazy" alt="Nine oval wooden keychains with an engraved running horse and the words thoroughbred express"><figcaption>Nine of the finished wooden keychains.</figcaption></figure>
-    <figure><img src="images/keychains-lightburn.jpg" width="1200" height="900" loading="lazy" alt="LightBurn software on a screen, showing one fill layer and two line layers with their speed and power settings"><figcaption>The layers in LightBurn: one fill layer at 50 mm/s and 9% power, two line layers at 10 mm/s and 75% power.</figcaption></figure>
-  </div>
-  <h3>Fusion 360 and 3D printing</h3>
-  <p>I modeled a Thoroughbred Express keychain in Autodesk Fusion 360 and 3D printed it.</p>
-</section>
+<section class="seq" data-curve style="height:270vh" id="model" aria-label="Excel cost model"><div class="pin"><svg id="curve" aria-hidden="true"></svg>
+  <div class="beat top" data-at="-1 2"><div class="unit">Age</div><div class="big" id="age">25</div><p id="ageText">How do you spend a lifetime of savings and never run out too early?</p></div>
+  <div class="note">The curve shows the idea, not the numbers in my report</div>
+</div></section>
+<section class="info"><h3>I built the Excel model that finds the answer. It earned 20 out of 20.</h3><dl>
+  <div><dt>Model</dt><dd>One input sheet and five cases, with yearly income, taxes, expenses and investment growth</dd></div>
+  <div><dt>Finds</dt><dd>The break-even retirement age and the largest yearly donation, with Goal Seek</dd></div>
+  <div><dt>Where</dt><dd>Engineering Cost Analysis and Economy, fall 2026. Individual report with 19 sources.</dd></div>
+  <div><dt>Skills</dt><dd>Microsoft Excel, engineering economics, data analysis, technical writing</dd></div></dl></section>
 
-<section id="tempo">
-  <h2>Tempo, a chess training web app</h2>
-  <p class="meta"><span class="status">Released December 29, 2026.</span> <a href="https://benjaminholmes011.github.io/tempo/">Open Tempo</a> or <a href="https://github.com/benjaminholmes011/tempo">see the files on GitHub</a>.</p>
-  <figure>
-    <img src="images/tempo-freestyle.jpg" width="1264" height="790" alt="Tempo's Freestyle screen: a chess board after three moves, with a list of the most common replies and their percentages">
-    <figcaption>Freestyle shows the most common replies to the position on the board.</figcaption>
-  </figure>
-  <div class="two" style="margin-top:28px">
-    <div>
-      <h3>Problem</h3>
-      <p>When I watched a chess lesson, I had to leave the position behind to try an idea. I wanted the board to stay next to the lesson.</p>
-      <h3>My role</h3>
-      <p>I led the product design and direction. I chose the layout, the practice flow and the visual style, and I compared options in several design reviews. OpenAI Codex, an AI coding tool, helped write the code.</p>
-      <h3>What it does today</h3>
-      <ul>
-        <li>135 named openings, for White and Black, with drills for each line</li>
-        <li>861 lesson videos beside a playable board</li>
-        <li>Theater mode that keeps your game when the window changes size</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Problems on the way</h3>
-      <ul>
-        <li><strong>The lesson competed with its own board.</strong> The next version made the position larger and the text shorter.</li>
-        <li><strong>Small screens.</strong> The board and the video stack on a phone. The layout was checked in a browser at seven window sizes.</li>
-        <li><strong>Licenses.</strong> The public site uses chess pieces with an open license, and the license file ships with it.</li>
-      </ul>
-      <h3>What is not done</h3>
-      <p>The public site has no chess engine. A Stockfish engine was connected in a version for my own computer. The site has not been tested on a physical phone yet.</p>
-      <h3>Tools</h3>
-      <p>HTML, CSS, JavaScript, Node.js, GitHub Pages, OpenAI Codex.</p>
-    </div>
-  </div>
-</section>
+<section id="tempo"><div id="app"><h2>Watch the lesson.<br>Play the move.</h2><p>Tempo keeps a playable chess board next to every video.</p><div id="screen"><img src="images/tempo-freestyle.jpg" width="1264" height="790" alt="Tempo with a chess board and a list of the most common replies"></div></div></section>
+<section class="info"><div><h3>I led the design of a public web app with 135 openings and 861 lesson videos.</h3><a class="go" href="https://benjaminholmes011.github.io/tempo/">Try Tempo</a></div><dl>
+  <div><dt>My part</dt><dd>Product design and direction: the layout, the practice flow and the visual style</dd></div>
+  <div><dt>AI help</dt><dd>OpenAI Codex helped write the code</dd></div>
+  <div><dt>Skills</dt><dd>Product design, user interface design, generative AI</dd></div></dl></section>
 
-<section id="carwash">
-  <h2>Work at a Car Wash, a simulation game</h2>
-  <p class="meta"><span class="status">In development, not released.</span></p>
-  <figure><img src="images/carwash-game.jpg" width="1631" height="812" loading="lazy" alt="In-game view of a finished car wash site with an office, a pay lane, two wash tunnels and the player holding a foam gun"><figcaption>The test version of the game, December 29, 2026. Shiny Wheels is an invented name.</figcaption></figure>
-  <div class="pair" style="margin-top:20px">
-    <figure><img src="images/carwash-tunnel.jpg" width="1600" height="900" loading="lazy" alt="Render of a car entering a wash tunnel with a conveyor, blue brushes and an entrance arch"><figcaption>Blender render of the tunnel, with conveyor, side brushes and top brush.</figcaption></figure>
-    <figure><img src="images/carwash-equipment-room.jpg" width="1600" height="900" loading="lazy" alt="Render of an equipment room with water tanks, filters, pumps, a compressor and chemical barrels"><figcaption>Blender render of the equipment room: water tanks, pumps, compressor and chemical supply.</figcaption></figure>
-  </div>
-  <div class="two">
-    <div>
-      <h3>Idea</h3>
-      <p>I know car wash equipment from work. I want players to build and run a wash with machines that look and act like real ones.</p>
-      <h3>My role</h3>
-      <p>I own the design. I set the requirements, decide between options, review the models and play the test builds. AI agents make the Blender models and the code from my direction.</p>
-    </div>
-    <div>
-      <h3>Status</h3>
-      <p>An early test version can be played. The equipment models and the core of the game are still changing.</p>
-      <h3>Earlier work</h3>
-      <p>From 2023 to 2025 a partner and I built about half of Nitro High School in Roblox Studio from reference photos. I also programmed objects in Luau.</p>
-    </div>
-  </div>
-</section>
-
+<section class="seq" data-seq="tunnel" style="height:380vh" id="sim" aria-label="Car wash simulation"><div class="pin shade"><canvas aria-hidden="true"></canvas>
+  <div class="beat" data-at="-1 .16"><h2>I know how a wash<br>works from the inside.</h2></div>
+  <div class="beat" data-at=".70 2"><h2>So I’m designing one.</h2><p>Work at a Car Wash is a simulation game in development. Players build and run a wash with machines that look and act like real ones.</p></div>
+  <div class="note">Blender scene from the game</div>
+</div></section>
+<section class="info"><h3>I own the design. An early test version can be played, and it isn’t released yet.</h3><dl>
+  <div><dt>My part</dt><dd><ul><li>Set the requirements</li><li>Review every model</li><li>Play the test builds and decide what changes</li></ul></dd></div>
+  <div><dt>AI help</dt><dd>AI agents make the Blender models and the code from my direction</dd></div>
+  <div><dt>Skills</dt><dd>Requirements, design review, generative AI</dd></div>
+  <div><dt>Before</dt><dd>From 2023 to 2025 a partner and I built about half of Nitro High School in Roblox Studio from reference photos. Skills: 3D modeling, teamwork, leadership, problem solving.</dd></div></dl></section>
 </main>
-<footer>
-  <p>The best way to reach me is <a href="https://www.linkedin.com/in/benjaminh011">LinkedIn</a>.</p>
+
+<footer id="contact"><h2>Need an engineering intern for summer 2027?</h2>
+  <a class="mail" href="mailto:benjaminholmes011@gmail.com">benjaminholmes011@gmail.com</a>
+  <div class="links"><a href="https://www.linkedin.com/in/benjaminh011">LinkedIn</a><a href="https://github.com/benjaminholmes011">GitHub</a></div>
+  <dl class="facts"><div><dt>Degree</dt><dd>B.S. Mechanical Engineering</dd></div><div><dt>Expected</dt><dd>December 2029</dd></div><div><dt>GPA</dt><dd>3.45</dd></div><div><dt>Member</dt><dd>ASME, student</dd></div><div><dt>Interests</dt><dd>Mechanical, manufacturing, maintenance</dd></div><div><dt>Location</dt><dd>Anywhere in the U.S.</dd></div></dl>
+  <p class="fine">I directed this page. Claude, an AI tool, wrote the code and built the 3D scenes in Blender. The scenes are illustrations, not photos of the original parts.</p>
 </footer>
+<script>
+const COUNT = { roller: [84, 40], truss: [64, 32], print: [72, 36], tunnel: [72, 36] };
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, t) => a + (b - a) * t;
+const ease = t => { t = clamp(t); return t * t * (3 - 2 * t) };
+const tall = () => innerHeight > innerWidth * 1.05;
+const seqs = [...document.querySelectorAll('.seq')].map(el => ({ el, name: el.dataset.seq, pin: el.querySelector('.pin'), cv: el.querySelector('canvas'), beats: [...el.querySelectorAll('.beat')].map(b => ({ b, r: b.dataset.at.split(' ').map(Number) })), tags: [...el.querySelectorAll('.tag')], p: 0, drawn: '' }));
+
+/* Each scene is one file, streamed. Every 16th picture comes first, so scrolling works early. */
+async function load(s) {
+  const v = tall() ? 1 : 0; if (s.v === v) return; s.v = v; const n = COUNT[s.name][v], set = s.name + (v ? '_p' : ''), img = Array(n); s.img = img; s.n = n; s.drawn = '';
+  const add = (i, src) => { const im = new Image(); im.onload = () => { img[i] = im; s.drawn = '' }; im.src = src };
+  try {
+    const res = await fetch(`scenes/${set}.bin`); if (!res.ok) throw new Error(res.status);
+    const rd = res.body.getReader(); let buf = new Uint8Array(0);
+    for (;;) {
+      const { done, value } = await rd.read(); if (done) break; const j = new Uint8Array(buf.length + value.length); j.set(buf); j.set(value, buf.length); buf = j; let p = 0;
+      while (buf.length - p >= 6) { const d = new DataView(buf.buffer, p), len = d.getUint32(2, true); if (buf.length - p - 6 < len) break; add(d.getUint16(0, true), URL.createObjectURL(new Blob([buf.slice(p + 6, p + 6 + len)], { type: 'image/webp' }))); p += 6 + len }
+      if (p) buf = buf.slice(p);
+    }
+  } catch { for (let i = 0; i < n; i++) add(i, `frames/${set}/${String(i).padStart(3, '0')}.webp`) } /* opened from disk: single pictures */
+}
+function nearest(s, i) { for (let d = 0; d < s.n; d++) { if (s.img[i - d]) return i - d; if (s.img[i + d]) return i + d } return -1 }
+function paint(s) {
+  const c = s.cv, D = Math.min(devicePixelRatio || 1, 2), W = s.pin.clientWidth, H = s.pin.clientHeight; const i = nearest(s, Math.round(Math.min(1, s.p / .88) * (s.n - 1))); if (i < 0) return;
+  const key = [i, W, H, s.name === 'roller' ? s.p.toFixed(4) : 0].join(); if (key === s.drawn) return; s.drawn = key;
+  if (c.width !== Math.round(W * D) || c.height !== Math.round(H * D)) { c.width = Math.round(W * D); c.height = Math.round(H * D) }
+  const g = c.getContext('2d'), im = s.img[i], k = Math.max(W / im.width, H / im.height), w = im.width * k, h = im.height * k;
+  let x = (W - w) / 2, y = (H - h) / 2; if (s.name === 'roller') { const q = 1 - ease(s.p / .24); if (tall()) y -= H * .13 * q; else x += W * .21 * q } if (s.name === 'truss') y -= H * .12 * ease((s.p - .3) / .5); else if (tall() && s.name === 'print') y -= H * .08;
+  g.setTransform(D, 0, 0, D, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.imageSmoothingQuality = 'high'; g.drawImage(im, x, y, w, h);
+  if (s.name === 'truss' && tall()) { const q = g.createLinearGradient(0, H * .44, 0, H * .62), e = ease((s.p - .4) / .4); q.addColorStop(0, 'transparent'); q.addColorStop(1, `rgba(0,0,0,${e})`); g.fillStyle = q; g.fillRect(0, H * .44, W, H * .56) }
+  if (y + h < H - 1) { const q = g.createLinearGradient(0, y + h - H * .3, 0, y + h - 2); q.addColorStop(0, 'transparent'); q.addColorStop(1, '#000'); g.fillStyle = q; g.fillRect(0, y + h - H * .3, W, H * .3 + 2) }
+  for (const t of s.tags) { t.style.left = x + w * t.dataset.x + 'px'; t.style.top = y + h * t.dataset.y + 'px' }
+}
+/* The savings curve: rises, peaks near retirement, and lands on zero at 85. */
+const svg = document.querySelector('#curve'), NS = 'http://www.w3.org/2000/svg'; let path, dot, len;
+const val = a => a < .62 ? Math.pow(a / .62, 2.1) : Math.pow(Math.max(0, 1 - Math.pow((a - .62) / .38, 1.55)), .9);
+function plot() {
+  const W = innerWidth, H = svg.parentNode.clientHeight, m = Math.max(20, Math.min(80, W * .05)), base = H * .86, top = tall() ? H * .56 : H * .30; svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const at = a => [m + a * (W - 2 * m), base - val(a) * (base - top)]; let d = ''; for (let i = 0; i <= 240; i++) { const [x, y] = at(i / 240); d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1) }
+  svg.innerHTML = `<path d="M${m} ${base}H${W - m}" stroke="rgba(244,244,242,.25)"/><path id="cp" d="${d}" fill="none" stroke="#f39a1f" stroke-width="${tall() ? 4 : 6}" stroke-linecap="round" stroke-linejoin="round"/><circle id="cd" r="${tall() ? 8 : 11}" fill="#f4f4f2"/>`;
+  path = svg.querySelector('#cp'); dot = svg.querySelector('#cd'); len = path.getTotalLength(); path.style.strokeDasharray = len; svg._at = at;
+}
+const age = document.querySelector('#age'), ageText = document.querySelector('#ageText'), loadN = document.querySelector('#load'), screen_ = document.querySelector('#screen');
+function curve(p) { const a = clamp((p - .06) / .84), [x, y] = svg._at(a); let lo = 0, hi = len; for (let i = 0; i < 14; i++) { const q = (lo + hi) / 2; path.getPointAtLength(q).x < x ? lo = q : hi = q } path.style.strokeDashoffset = len - lo; dot.setAttribute('cx', x); dot.setAttribute('cy', y); age.textContent = Math.round(25 + a * 60); const t = a > .985 ? 'Savings reach zero at age 85, and not before.' : 'How do you spend a lifetime of savings and never run out too early?'; if (ageText.textContent !== t) ageText.textContent = t }
+function step() {
+  const H = innerHeight;
+  for (const s of seqs) {
+    const r = s.el.getBoundingClientRect(); if (r.top > H * 2.5 || r.bottom < -H * 1.5) continue; if (s.name) load(s);
+    const want = clamp(-r.top / (r.height - s.pin.clientHeight)); if (r.top > H || r.bottom < 0) { s.p = want; continue }
+    s.p = calm || Math.abs(want - s.p) < .0004 ? want : mix(s.p, want, .16);
+    if (s.name) paint(s); else curve(s.p);
+    for (const { b, r: [a, z] } of s.beats) { const i = a < 0 ? 1 : ease((s.p - a) / .07), o = z > 1 ? 1 : 1 - ease((s.p - z) / .06), v = Math.min(i, o); b.style.opacity = v; b.style.visibility = v < .01 ? 'hidden' : 'visible'; b.style.transform = calm ? '' : `translateY(${(1 - i) * 36 - (1 - o) * 36}px)` }
+    if (s.tags.length) { s.tags.forEach((t, i) => t.style.opacity = ease((s.p - .87 - i * .015) / .05)) }
+    if (s.name === 'truss') loadN.textContent = (35.1 * ease((s.p - .44) / .46)).toFixed(1);
+  }
+  const q = screen_.getBoundingClientRect(); if (q.top < H * 1.4 && q.bottom > -200) { const v = calm ? 1 : ease(1 - (q.top - H * .12) / (H * .75)); screen_.style.transform = `rotateX(${(1 - v) * 38}deg) scale(${mix(.86, 1, v)})` }
+  document.querySelectorAll('[data-drift]').forEach(e => { const b = e.parentNode.getBoundingClientRect(); if (b.top < H && b.bottom > 0 && !calm) e.style.transform = `translateY(${((b.top + b.height / 2) / H - .5) * -6}%)` });
+  requestAnimationFrame(step);
+}
+addEventListener('resize', () => { plot(); seqs.forEach(s => s.drawn = '') }); plot(); step();
+</script>
 </body>
 </html>
